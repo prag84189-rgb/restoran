@@ -1,0 +1,154 @@
+/* ======= testimoni ======= */
+.testimoni img {
+    width: 80px;
+    height: 80px;
+}
+
+.gallery-tittle {
+    font-weight: 700;
+    position: relative;
+    margin-bottom: 30px;
+}
+/*efek Hover pada Grid Gambar Bootstrap */
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: relative;
+    cursor: pointer;
+}
+.gallery-item img {
+    transition: transform 0.5s ease;
+    width: 100%; 
+    height: 250px;
+    object-fit: cover;/* memastikan gambar terpotong rapi memenuhi kotak */
+}
+/*gambar membesar sedikit saat diarahkan kursor */
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+/* efek overlay hitam transparan saat di-hover*/
+.gallery-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+.gallery-overlay i {
+    color: #fff;
+    font-size: 2rem;
+}
+
+/*efek overlay hitam transparan saat di-hover
+
+/*Hero 1: image parallax */
+        .hero-1 {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                        url('navbar.jpg');
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+}
+
+* {
+    margin: 0;
+    padding: 6;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+    padding: 50px;
+    text-align: center;
+    color: #666;
+}
+
+/* ==== FOOTER ==== */
+footer {
+    background-color: #1a1a1a;
+    color: #ccc;
+    padding: 40px 20px 20px;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: o auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.footer-section p,
+.footer-section a {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.7;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: #ffffff;
+}
+
+.social-links a {
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.social-links a:hover {
+    color: #ccc;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 80px;
+    border-top: 1px solid #333;
+    font-size: 13px;
+    color: #888;
+}
+
+/* Mengubah warna link footer menjadi putih */
+footer a,
+footera:visited {
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+.footer-link:hover {
+    color: #ffc107; /*Warna kuning saat hover agar kontras */
+    padding-left: 5px;
+}
+
+.accordion-button:not(.collapsed) {
+            background-color: #f8c858 !important; /*warna latar belakang tombol saat aktif */
+            color: #333; /*warna teks tombol saat aktif */
+}
+.accordion-button {
+    color: #555; /*warna teks tombol saat tidak aktif */
+}
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(248, 200, 88, 0.25); /*efek bayangan saat fokus */
+}
+
+
+
+
+
